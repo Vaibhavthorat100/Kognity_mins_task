@@ -1,0 +1,25 @@
+name,phone,message_sent,timestamp,status
+John Doe,1234567890,"
+Hello John Doe! 
+
+Thank you for your interest in our services. We're excited to connect with you!
+
+...",2025-09-30 08:10:39,DEMO
+Jane Smith,987654321,"
+Hello Jane Smith! 
+
+Thank you for your interest in our services. We're excited to connect with you!...",2025-09-30 08:10:39,DEMO
+Bob Johnson,1122334455,"
+Hello Bob Johnson! 
+
+Thank you for your interest in our services. We're excited to connect with you...",2025-09-30 08:10:39,DEMO
+John Doe,1234567890,"
+Hello John Doe! 
+
+Thank you for your interest in our services. We're excited to connect with you!
+
+...",2025-09-30 08:10:39,DEMO
+Alice Brown,4455667788,"
+Hello Alice Brown! 
+
+Thank you for your interest in our services. We're excited to connect with you...",2025-09-30 08:10:39,DEMO

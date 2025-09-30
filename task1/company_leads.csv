@@ -1,0 +1,7 @@
+name,email,phone,date,source
+John Doe,john@example.com,1234567890,2024-01-15,Website
+Jane Smith,jane@example.com,0987654321,2024-01-15,Referral
+Bob Johnson,bob@example.com,1122334455,2024-01-16,Social Media
+Invalid Email,invalid-email,1234567890,2024-01-16,Website
+John Doe,john@example.com,1234567890,2024-01-17,Website
+Alice Brown,alice@example.com,4455667788,2024-01-18,Event

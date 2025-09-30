@@ -1,0 +1,6 @@
+timestamp,template,name,email,status
+2025-09-30 09:14:17,welcome,John Doe,john@example.com,DEMO_SUCCESS
+2025-09-30 09:14:17,welcome,Jane Smith,jane@example.com,DEMO_SUCCESS
+2025-09-30 09:14:17,welcome,Bob Johnson,bob@example.com,DEMO_SUCCESS
+2025-09-30 09:14:17,welcome,John Doe,john@example.com,DEMO_SUCCESS
+2025-09-30 09:14:17,welcome,Alice Brown,alice@example.com,DEMO_SUCCESS
